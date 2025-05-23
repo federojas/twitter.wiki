@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/c77ff723-acfd-4b10-a4d4-89e92bafd698)
+![twitter application architecture](https://github.com/user-attachments/assets/255efd67-4437-4a11-8461-d4128a69ef88)
 
 Para el desarrollo de la aplicación se utilizó el framework de Nodes.js: Nest.js. Utilizando este framework junto a Express.js se construyó una API REST para ser consumida por clientes como podría ser una SPA. Para mayor robustez y mantenibilidad del código se utilizó TypeScript con su tipado estático en lugar de plain JavaScript. También, en contexto del challenge, se optó por utilizar el framework Nest.js por la gran velocidad de desarrollo que da utilizar TS/JS vs utilizar frameworks similares con lenguajes más verbose como Spring y Java. Se utilizó Domain Driven Design con su layered architecture y el concepto de use-cases de clean architecture para permitir futuras capas de presentación como podría ser un CLI.
 
