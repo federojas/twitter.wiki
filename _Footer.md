@@ -1,0 +1,2 @@
+La página de **High Level Architecture** contiene la arquitectura de despliegue/deployment de la solución. 
+La página de **Application Architecture** contiene la arquitectura del código del challenge desarrollado.
